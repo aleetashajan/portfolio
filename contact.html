@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <style>
+        .contact-section{
+    padding:80px 8%;
+    background:#f8f9fa;
+}
+
+.contact-section h1{
+    text-align:center;
+    color:rgb(41,103,55);
+    font-size:50px;
+}
+
+.subtitle{
+    text-align:center;
+    color:gray;
+    margin-bottom:50px;
+}
+
+.contact-container{
+    display:flex;
+    justify-content:space-between;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.contact-form{
+    flex:1;
+    min-width:350px;
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.contact-form input,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    margin-bottom:20px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    outline:none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color:rgb(41,103,55);
+}
+
+.contact-form button{
+    background:rgb(41,103,55);
+    color:white;
+    border:none;
+    padding:14px 30px;
+    border-radius:30px;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.contact-form button:hover{
+    background:#21552d;
+    transform:translateY(-3px);
+}
+
+.contact-info{
+    flex:1;
+    min-width:300px;
+    background:rgb(41,103,55);
+    color:white;
+    padding:35px;
+    border-radius:20px;
+}
+
+.contact-info h2{
+    color:yellow;
+    margin-bottom:25px;
+}
+
+.contact-info p{
+    font-size:18px;
+    margin:18px 0;
+}
+
+.contact-info hr{
+    border:1px solid rgba(255,255,255,.3);
+    margin:30px 0;
+}
+.navbar{
+    background-color: rgb(41,103,55) !important;
+    width: 90%;
+    margin: 15px auto;
+    border-radius: 40px;
+    padding: 8px 20px;
+    min-height: 50px;
+}
+
+.navbar-brand{
+    color: white !important;
+    font-size: 24px;
+}
+
+.navbar-collapse{
+    display: flex;
+    align-items: center;
+}
+
+.navbar-nav{
+    margin: 0 auto;
+    gap: 35px;
+}
+
+.nav-link{
+    color: white !important;
+    font-size: 16px;
+}
+
+.sign-btn{
+    background-color: yellow;
+    color: rgb(41,103,55);
+    border: none;
+    border-radius: 25px;
+    padding: 8px 20px;
+    font-weight: bold;
+}
+    </style>
+</head>
+<body>
+    <div class="nav1">
+<nav class="navbar navbar-expand-lg" style="background-color: rgb(41, 103, 55);">
+    <a class="navbar-brand ms-2" href="#" style="color: rgb(252, 251, 250);">
+        <b><i>Aleeta</i></b></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse d-flex" id="navbarNav">
+        
+      <ul class="navbar-nav mx-auto">
+    <li class="nav-item">
+        <a class="nav-link" href="./portfolio.html"><b>Home</b></a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="./about.html"><b>About</b></a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="./project.html"><b>Projects</b></a>
+    </li>
+
+    <li class="nav-item">
+        <a class="nav-link" href="./contact.html"><b>Contact</b></a>
+    </li>
+</ul>
+
+<button class="sign-btn">Hire me</button>
+    </div>
+    </nav></div>
+    <section id="contact" class="contact-section">
+
+    <h1>Contact Me</h1>
+    <p class="subtitle">
+        Let's work together! Feel free to contact me anytime.
+    </p>
+
+    <div class="contact-container">
+
+        <div class="contact-form">
+
+            <input type="text" placeholder="Your Name">
+
+            <input type="email" placeholder="Your Email">
+
+            <input type="text" placeholder="Subject">
+
+            <textarea rows="6" placeholder="Your Message"></textarea>
+
+            <button>Send Message</button>
+
+        </div>
+
+        <div class="contact-info">
+
+            <h2>Get in Touch</h2>
+
+            <p>📞 +91 98765 43210</p>
+
+            <p>✉ aleeta@email.com</p>
+
+            <p>📍 Kerala, India</p>
+
+            <hr>
+
+            <p>💻 GitHub</p>
+            <p>🔗 LinkedIn</p>
+            <p>📷 Instagram</p>
+
+        </div>
+
+    </div>
+
+</section>
+</body>
+</html>
